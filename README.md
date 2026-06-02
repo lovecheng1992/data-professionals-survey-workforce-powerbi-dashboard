@@ -111,28 +111,14 @@ This project demonstrates the following Power BI and data analytics skills:
 
 ![Data Professional Survey Dashboard](screenshots/data_professional_survey_dashboard.png)
 
-## Key Findings
+## Key Findings and Practical Implications
 
 - The survey included 630 respondents, with an average age of 29.87.
-- Data Scientists had the highest average salary among the surveyed job titles.
-- Data Engineers and Data Architects also showed relatively high average salary levels.
-- Python was the most popular programming language among respondents.
-- The United States and India were major country groups represented in the survey.
-- Respondents reported an average work-life balance happiness score of 5.74 out of 10.
-- Respondents reported a lower average salary happiness score of 4.27 out of 10.
-- The results suggest that respondents were generally more satisfied with work-life balance than salary.
-- Many respondents felt that breaking into the data field was challenging.
-
-## Business Recommendations
-
-Based on the dashboard, students, career changers, and business stakeholders could use this analysis to:
-
-- Focus on Python as an important programming language for data-related roles.
-- Compare salary expectations across different data job titles.
-- Understand that technical skills alone may not fully explain career satisfaction.
-- Pay attention to salary satisfaction, as it appears lower than work-life balance satisfaction.
-- Support new data professionals with clearer learning paths, mentoring, and entry-level opportunities.
-- Use country-level filtering to compare survey trends across different regions.
+- Data Scientists had the highest average salary among the surveyed job titles, suggesting that this role may have stronger earning potential within the survey sample.
+- Python was the most popular programming language among respondents, making it an important skill for people entering or developing in data-related roles.
+- The United States and India were major country groups in the survey, which may influence the overall salary and career trend results.
+- Respondents reported higher happiness with work-life balance than with salary, suggesting that compensation may be a larger concern than work-life balance.
+- The difficulty chart shows that some respondents found it difficult to break into the data field.
 
 ## Limitations
 
